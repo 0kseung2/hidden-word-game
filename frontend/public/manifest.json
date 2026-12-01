@@ -1,0 +1,10 @@
+{
+  "name": "히든 워드 × 꼬맨틀",
+  "short_name": "히든워드",
+  "description": "AI 의미 유사도로 즐기는 혼자 하기 꼬맨틀 & 1:1 히든 워드 심리 추리 게임",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#090b10",
+  "orientation": "portrait"
+}

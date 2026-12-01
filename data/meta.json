@@ -1,0 +1,21 @@
+{
+  "model_id": "nlpai-lab/KURE-v1",
+  "vocab_size": 29955,
+  "dim": 1024,
+  "quantization": "int8_per_row",
+  "centered": true,
+  "calibration_ref": {
+    "top1_mean": 0.6817,
+    "top5_mean": 0.5242,
+    "top10_mean": 0.4451,
+    "top50_mean": 0.3033,
+    "top200_mean": 0.2156,
+    "top1000_mean": 0.1314,
+    "median_mean": -0.006
+  },
+  "files": {
+    "vocab": "vocab.json",
+    "embeddings": "embeddings.i8.bin",
+    "scales": "scales.f32.bin"
+  }
+}

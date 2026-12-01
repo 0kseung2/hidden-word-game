@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# OS
+.DS_Store
+
+# Standalone HF Space bundle (duplicated data/app for direct HF upload)
+hf-space/app/
+hf-space/data/
+hf-space/requirements.txt
+
